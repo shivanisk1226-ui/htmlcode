@@ -1,0 +1,50 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial;
+    font-size: 16px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.container {
+    width: 400px;
+    max-width: 50%;
+    margin: auto;
+}
+
+div {
+    padding: 10px;
+    margin: 12px auto;
+    background-color: lightyellow;
+    border: 2px solid black;
+}
+
+
+.box-px {
+    width: 100px; height: 100px;
+    font-size: 14px;
+    background-color: lightcoral;
+}
+
+
+.box-em {
+    width: 10em;
+    font-size: 1em;
+    background-color: lightgreen;
+}
+
+.box-rem {
+    width: 10rem;
+    font-size: 1rem;
+    background-color: gold;
+}
+
+
+.box-percent {
+    width: 50%;
+    font-size: 100%;
+    background-color: lightpink;
+}
